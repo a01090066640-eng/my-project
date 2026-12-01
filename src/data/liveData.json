@@ -2,56 +2,70 @@
   "dashboardMeta": {
     "title": "내 지표 대시보드",
     "subtitle": "매일 자동 수집되는 암호화폐·환율·주가지수·원자재 지표",
-    "generatedAt": "2026-11-30 03:36 UTC",
+    "generatedAt": "2026-12-01 11:01 UTC",
     "dataMode": "live"
   },
   "actionItems": [],
   "recentUpdates": [
     {
       "cadence": "일간",
-      "count": 6,
+      "count": 8,
       "items": [
         {
           "id": "update-btc",
           "category": "암호화폐",
           "title": "비트코인 (BTC/USD)",
-          "latestLabel": "2026-11-30",
-          "updatedLabel": "2026-11-30"
+          "latestLabel": "2026-12-01",
+          "updatedLabel": "2026-12-01"
         },
         {
           "id": "update-eth",
           "category": "암호화폐",
           "title": "이더리움 (ETH/USD)",
-          "latestLabel": "2026-11-30",
-          "updatedLabel": "2026-11-30"
+          "latestLabel": "2026-12-01",
+          "updatedLabel": "2026-12-01"
         },
         {
           "id": "update-usdkrw",
           "category": "환율",
           "title": "달러/원 환율",
-          "latestLabel": "2026-11-30",
-          "updatedLabel": "2026-11-30"
+          "latestLabel": "2026-12-01",
+          "updatedLabel": "2026-12-01"
         },
         {
           "id": "update-kospi",
           "category": "주가지수",
           "title": "코스피 지수",
+          "latestLabel": "2026-12-01",
+          "updatedLabel": "2026-12-01"
+        },
+        {
+          "id": "update-sp500",
+          "category": "주가지수",
+          "title": "S&P 500",
           "latestLabel": "2026-11-30",
-          "updatedLabel": "2026-11-30"
+          "updatedLabel": "2026-12-01"
+        },
+        {
+          "id": "update-nasdaq",
+          "category": "주가지수",
+          "title": "나스닥 종합지수",
+          "latestLabel": "2026-11-30",
+          "updatedLabel": "2026-12-01"
         },
         {
           "id": "update-wti",
           "category": "원자재",
           "title": "WTI 원유",
-          "latestLabel": "2026-11-30",
-          "updatedLabel": "2026-11-30"
+          "latestLabel": "2026-12-01",
+          "updatedLabel": "2026-12-01"
         },
         {
           "id": "update-gold",
           "category": "원자재",
           "title": "금 (Gold)",
-          "latestLabel": "2026-11-30",
-          "updatedLabel": "2026-11-30"
+          "latestLabel": "2026-12-01",
+          "updatedLabel": "2026-12-01"
         }
       ]
     }
@@ -65,20 +79,30 @@
           "category": "주가지수",
           "severity": "critical",
           "title": "코스피 지수 1일 급등",
-          "value": "5,131.58pt (+8.98%)",
-          "asOf": "2026-11-30",
-          "updatedAsOf": "2026-11-30",
-          "detail": "2026-11-30 기준"
+          "value": "5,284.58pt (+5.56%)",
+          "asOf": "2026-12-01",
+          "updatedAsOf": "2026-12-01",
+          "detail": "2026-12-01 기준"
         },
         {
           "id": "notable-sp500",
           "category": "주가지수",
-          "severity": "serious",
+          "severity": "critical",
           "title": "S&P 500 1일 급등",
-          "value": "7,297.49pt (+1.70%)",
-          "asOf": "2026-11-27",
-          "updatedAsOf": "2026-11-30",
-          "detail": "2026-11-27 기준"
+          "value": "7,344.73pt (+6.29%)",
+          "asOf": "2026-11-30",
+          "updatedAsOf": "2026-12-01",
+          "detail": "2026-11-30 기준"
+        },
+        {
+          "id": "notable-nasdaq",
+          "category": "주가지수",
+          "severity": "critical",
+          "title": "나스닥 종합지수 1일 급등",
+          "value": "24,479.21pt (+8.23%)",
+          "asOf": "2026-11-30",
+          "updatedAsOf": "2026-12-01",
+          "detail": "2026-11-30 기준"
         }
       ]
     },
@@ -86,14 +110,14 @@
       "category": "원자재",
       "items": [
         {
-          "id": "notable-wti",
+          "id": "notable-gold",
           "category": "원자재",
-          "severity": "serious",
-          "title": "WTI 원유 1일 급등",
-          "value": "83.81 USD/bbl (+4.54%)",
-          "asOf": "2026-11-30",
-          "updatedAsOf": "2026-11-30",
-          "detail": "2026-11-30 기준"
+          "severity": "critical",
+          "title": "금 (Gold) 1일 급등",
+          "value": "3,678.90 USD/oz (+4.05%)",
+          "asOf": "2026-12-01",
+          "updatedAsOf": "2026-12-01",
+          "detail": "2026-12-01 기준"
         }
       ]
     }
@@ -137,10 +161,10 @@
     "totalIndicators": 8,
     "delayedIndicators": 0,
     "notableCount": {
-      "critical": 1,
-      "serious": 2,
+      "critical": 4,
+      "serious": 0,
       "info": 0,
-      "total": 3
+      "total": 4
     }
   }
 }
