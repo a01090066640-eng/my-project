@@ -2,87 +2,96 @@
   "dashboardMeta": {
     "title": "내 지표 대시보드",
     "subtitle": "매일 자동 수집되는 암호화폐·환율·주가지수·원자재 지표",
-    "generatedAt": "2026-12-07 03:40 UTC",
+    "generatedAt": "2026-12-08 07:47 UTC",
     "dataMode": "live"
   },
   "actionItems": [],
   "recentUpdates": [
     {
       "cadence": "일간",
-      "count": 6,
+      "count": 8,
       "items": [
         {
           "id": "update-btc",
           "category": "암호화폐",
           "title": "비트코인 (BTC/USD)",
-          "latestLabel": "2026-12-07",
-          "updatedLabel": "2026-12-07"
+          "latestLabel": "2026-12-08",
+          "updatedLabel": "2026-12-08"
         },
         {
           "id": "update-eth",
           "category": "암호화폐",
           "title": "이더리움 (ETH/USD)",
-          "latestLabel": "2026-12-07",
-          "updatedLabel": "2026-12-07"
+          "latestLabel": "2026-12-08",
+          "updatedLabel": "2026-12-08"
         },
         {
           "id": "update-usdkrw",
           "category": "환율",
           "title": "달러/원 환율",
-          "latestLabel": "2026-12-07",
-          "updatedLabel": "2026-12-07"
+          "latestLabel": "2026-12-08",
+          "updatedLabel": "2026-12-08"
         },
         {
           "id": "update-kospi",
           "category": "주가지수",
           "title": "코스피 지수",
+          "latestLabel": "2026-12-08",
+          "updatedLabel": "2026-12-08"
+        },
+        {
+          "id": "update-sp500",
+          "category": "주가지수",
+          "title": "S&P 500",
           "latestLabel": "2026-12-07",
-          "updatedLabel": "2026-12-07"
+          "updatedLabel": "2026-12-08"
+        },
+        {
+          "id": "update-nasdaq",
+          "category": "주가지수",
+          "title": "나스닥 종합지수",
+          "latestLabel": "2026-12-07",
+          "updatedLabel": "2026-12-08"
         },
         {
           "id": "update-wti",
           "category": "원자재",
           "title": "WTI 원유",
-          "latestLabel": "2026-12-07",
-          "updatedLabel": "2026-12-07"
+          "latestLabel": "2026-12-08",
+          "updatedLabel": "2026-12-08"
         },
         {
           "id": "update-gold",
           "category": "원자재",
           "title": "금 (Gold)",
-          "latestLabel": "2026-12-07",
-          "updatedLabel": "2026-12-07"
+          "latestLabel": "2026-12-08",
+          "updatedLabel": "2026-12-08"
         }
       ]
     }
   ],
   "notableIndicators": [
     {
-      "category": "암호화폐",
-      "items": [
-        {
-          "id": "notable-btc",
-          "category": "암호화폐",
-          "severity": "serious",
-          "title": "비트코인 (BTC/USD) 1일 급등",
-          "value": "$46,859.00 (+5.65%)",
-          "asOf": "2026-12-07",
-          "updatedAsOf": "2026-12-07",
-          "detail": "2026-12-07 기준"
-        }
-      ]
-    },
-    {
       "category": "주가지수",
       "items": [
         {
-          "id": "notable-kospi",
+          "id": "notable-sp500",
           "category": "주가지수",
           "severity": "serious",
-          "title": "코스피 지수 1일 급등",
-          "value": "5,302.48pt (+1.56%)",
+          "title": "S&P 500 1일 급락",
+          "value": "7,222.54pt (-1.66%)",
           "asOf": "2026-12-07",
-          "updatedAsOf": "2026-12-07",
+          "updatedAsOf": "2026-12-08",
+          "detail": "2026-12-07 기준"
+        },
+        {
+          "id": "notable-nasdaq",
+          "category": "주가지수",
+          "severity": "serious",
+          "title": "나스닥 종합지수 1일 급락",
+          "value": "23,826.03pt (-2.67%)",
+          "asOf": "2026-12-07",
+          "updatedAsOf": "2026-12-08",
           "detail": "2026-12-07 기준"
         }
       ]
@@ -91,14 +100,14 @@
       "category": "원자재",
       "items": [
         {
-          "id": "notable-gold",
+          "id": "notable-wti",
           "category": "원자재",
-          "severity": "critical",
-          "title": "금 (Gold) 1일 급등",
-          "value": "3,798.90 USD/oz (+4.72%)",
-          "asOf": "2026-12-07",
-          "updatedAsOf": "2026-12-07",
-          "detail": "2026-12-07 기준"
+          "severity": "serious",
+          "title": "WTI 원유 1일 급락",
+          "value": "81.49 USD/bbl (-3.40%)",
+          "asOf": "2026-12-08",
+          "updatedAsOf": "2026-12-08",
+          "detail": "2026-12-08 기준"
         }
       ]
     }
@@ -142,8 +151,8 @@
     "totalIndicators": 8,
     "delayedIndicators": 0,
     "notableCount": {
-      "critical": 1,
-      "serious": 2,
+      "critical": 0,
+      "serious": 3,
       "info": 0,
       "total": 3
     }
