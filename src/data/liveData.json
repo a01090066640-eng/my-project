@@ -2,70 +2,63 @@
   "dashboardMeta": {
     "title": "내 지표 대시보드",
     "subtitle": "매일 자동 수집되는 암호화폐·환율·주가지수·원자재 지표",
-    "generatedAt": "2026-12-11 11:39 UTC",
+    "generatedAt": "2026-12-12 11:54 UTC",
     "dataMode": "live"
   },
   "actionItems": [],
   "recentUpdates": [
     {
       "cadence": "일간",
-      "count": 8,
+      "count": 7,
       "items": [
         {
           "id": "update-btc",
           "category": "암호화폐",
           "title": "비트코인 (BTC/USD)",
-          "latestLabel": "2026-12-11",
-          "updatedLabel": "2026-12-11"
+          "latestLabel": "2026-12-12",
+          "updatedLabel": "2026-12-12"
         },
         {
           "id": "update-eth",
           "category": "암호화폐",
           "title": "이더리움 (ETH/USD)",
-          "latestLabel": "2026-12-11",
-          "updatedLabel": "2026-12-11"
+          "latestLabel": "2026-12-12",
+          "updatedLabel": "2026-12-12"
         },
         {
           "id": "update-usdkrw",
           "category": "환율",
           "title": "달러/원 환율",
-          "latestLabel": "2026-12-11",
-          "updatedLabel": "2026-12-11"
-        },
-        {
-          "id": "update-kospi",
-          "category": "주가지수",
-          "title": "코스피 지수",
-          "latestLabel": "2026-12-11",
-          "updatedLabel": "2026-12-11"
+          "latestLabel": "2026-12-12",
+          "updatedLabel": "2026-12-12"
         },
         {
           "id": "update-sp500",
           "category": "주가지수",
           "title": "S&P 500",
-          "latestLabel": "2026-12-10",
-          "updatedLabel": "2026-12-11"
+          "latestLabel": "2026-12-11",
+          "updatedLabel": "2026-12-12"
         },
         {
           "id": "update-nasdaq",
           "category": "주가지수",
           "title": "나스닥 종합지수",
-          "latestLabel": "2026-12-10",
-          "updatedLabel": "2026-12-11"
+          "latestLabel": "2026-12-11",
+          "updatedLabel": "2026-12-12"
         },
         {
           "id": "update-wti",
           "category": "원자재",
           "title": "WTI 원유",
           "latestLabel": "2026-12-11",
-          "updatedLabel": "2026-12-11"
+          "updatedLabel": "2026-12-12"
         },
         {
           "id": "update-gold",
           "category": "원자재",
           "title": "금 (Gold)",
           "latestLabel": "2026-12-11",
-          "updatedLabel": "2026-12-11"
+          "updatedLabel": "2026-12-12"
         }
       ]
     }
@@ -81,7 +74,7 @@
           "title": "코스피 지수 1일 급락",
           "value": "5,064.32pt (-3.38%)",
           "asOf": "2026-12-11",
-          "updatedAsOf": "2026-12-11",
+          "updatedAsOf": "2026-12-12",
           "detail": "2026-12-11 기준"
         },
         {
@@ -89,20 +82,20 @@
           "category": "주가지수",
           "severity": "critical",
           "title": "S&P 500 1일 급락",
-          "value": "7,046.57pt (-4.85%)",
-          "asOf": "2026-12-10",
-          "updatedAsOf": "2026-12-11",
-          "detail": "2026-12-10 기준"
+          "value": "7,066.17pt (-3.16%)",
+          "asOf": "2026-12-11",
+          "updatedAsOf": "2026-12-12",
+          "detail": "2026-12-11 기준"
         },
         {
           "id": "notable-nasdaq",
           "category": "주가지수",
-          "severity": "critical",
+          "severity": "serious",
           "title": "나스닥 종합지수 1일 급락",
-          "value": "23,334.34pt (-5.81%)",
-          "asOf": "2026-12-10",
-          "updatedAsOf": "2026-12-11",
-          "detail": "2026-12-10 기준"
+          "value": "23,587.96pt (-2.48%)",
+          "asOf": "2026-12-11",
+          "updatedAsOf": "2026-12-12",
+          "detail": "2026-12-11 기준"
         }
       ]
     },
@@ -114,9 +107,9 @@
           "category": "원자재",
           "severity": "serious",
           "title": "WTI 원유 1일 급락",
-          "value": "77.66 USD/bbl (-4.82%)",
+          "value": "77.20 USD/bbl (-5.38%)",
           "asOf": "2026-12-11",
-          "updatedAsOf": "2026-12-11",
+          "updatedAsOf": "2026-12-12",
           "detail": "2026-12-11 기준"
         }
       ]
@@ -161,8 +154,8 @@
     "totalIndicators": 8,
     "delayedIndicators": 0,
     "notableCount": {
-      "critical": 3,
-      "serious": 1,
+      "critical": 2,
+      "serious": 2,
       "info": 0,
       "total": 4
     }
