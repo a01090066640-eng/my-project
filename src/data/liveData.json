@@ -2,7 +2,7 @@
   "dashboardMeta": {
     "title": "내 지표 대시보드",
     "subtitle": "매일 자동 수집되는 암호화폐·환율·주가지수·원자재 지표",
-    "generatedAt": "2026-12-17 02:37 UTC",
+    "generatedAt": "2026-12-18 01:36 UTC",
     "dataMode": "live"
   },
   "actionItems": [],
@@ -15,57 +15,57 @@
           "id": "update-btc",
           "category": "암호화폐",
           "title": "비트코인 (BTC/USD)",
-          "latestLabel": "2026-12-17",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-18",
+          "updatedLabel": "2026-12-18"
         },
         {
           "id": "update-eth",
           "category": "암호화폐",
           "title": "이더리움 (ETH/USD)",
-          "latestLabel": "2026-12-17",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-18",
+          "updatedLabel": "2026-12-18"
         },
         {
           "id": "update-usdkrw",
           "category": "환율",
           "title": "달러/원 환율",
-          "latestLabel": "2026-12-17",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-18",
+          "updatedLabel": "2026-12-18"
         },
         {
           "id": "update-kospi",
           "category": "주가지수",
           "title": "코스피 지수",
-          "latestLabel": "2026-12-17",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-18",
+          "updatedLabel": "2026-12-18"
         },
         {
           "id": "update-sp500",
           "category": "주가지수",
           "title": "S&P 500",
-          "latestLabel": "2026-12-16",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-17",
+          "updatedLabel": "2026-12-18"
         },
         {
           "id": "update-nasdaq",
           "category": "주가지수",
           "title": "나스닥 종합지수",
-          "latestLabel": "2026-12-16",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-17",
+          "updatedLabel": "2026-12-18"
         },
         {
           "id": "update-wti",
           "category": "원자재",
           "title": "WTI 원유",
-          "latestLabel": "2026-12-17",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-18",
+          "updatedLabel": "2026-12-18"
         },
         {
           "id": "update-gold",
           "category": "원자재",
           "title": "금 (Gold)",
-          "latestLabel": "2026-12-17",
-          "updatedLabel": "2026-12-17"
+          "latestLabel": "2026-12-18",
+          "updatedLabel": "2026-12-18"
         }
       ]
     }
@@ -77,32 +77,47 @@
         {
           "id": "notable-kospi",
           "category": "주가지수",
-          "severity": "critical",
-          "title": "코스피 지수 1일 급락",
-          "value": "5,140.10pt (-3.94%)",
-          "asOf": "2026-12-17",
-          "updatedAsOf": "2026-12-17",
-          "detail": "2026-12-17 기준"
+          "severity": "serious",
+          "title": "코스피 지수 1일 급등",
+          "value": "5,189.41pt (+2.47%)",
+          "asOf": "2026-12-18",
+          "updatedAsOf": "2026-12-18",
+          "detail": "2026-12-18 기준"
         },
         {
           "id": "notable-sp500",
           "category": "주가지수",
-          "severity": "critical",
-          "title": "S&P 500 1일 급락",
-          "value": "6,974.08pt (-3.91%)",
-          "asOf": "2026-12-16",
-          "updatedAsOf": "2026-12-17",
-          "detail": "2026-12-16 기준"
+          "severity": "serious",
+          "title": "S&P 500 1일 급등",
+          "value": "7,196.60pt (+2.13%)",
+          "asOf": "2026-12-17",
+          "updatedAsOf": "2026-12-18",
+          "detail": "2026-12-17 기준"
         },
         {
           "id": "notable-nasdaq",
           "category": "주가지수",
+          "severity": "critical",
+          "title": "나스닥 종합지수 1일 급등",
+          "value": "24,420.18pt (+4.65%)",
+          "asOf": "2026-12-17",
+          "updatedAsOf": "2026-12-18",
+          "detail": "2026-12-17 기준"
+        }
+      ]
+    },
+    {
+      "category": "원자재",
+      "items": [
+        {
+          "id": "notable-wti",
+          "category": "원자재",
           "severity": "serious",
-          "title": "나스닥 종합지수 1일 급락",
-          "value": "23,448.50pt (-2.56%)",
-          "asOf": "2026-12-16",
-          "updatedAsOf": "2026-12-17",
-          "detail": "2026-12-16 기준"
+          "title": "WTI 원유 1일 급등",
+          "value": "80.37 USD/bbl (+3.68%)",
+          "asOf": "2026-12-18",
+          "updatedAsOf": "2026-12-18",
+          "detail": "2026-12-18 기준"
         }
       ]
     }
@@ -146,10 +161,10 @@
     "totalIndicators": 8,
     "delayedIndicators": 0,
     "notableCount": {
-      "critical": 2,
-      "serious": 1,
+      "critical": 1,
+      "serious": 3,
       "info": 0,
-      "total": 3
+      "total": 4
     }
   }
 }
