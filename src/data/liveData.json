@@ -2,35 +2,42 @@
   "dashboardMeta": {
     "title": "내 지표 대시보드",
     "subtitle": "매일 자동 수집되는 암호화폐·환율·주가지수·원자재 지표",
-    "generatedAt": "2026-12-26 02:28 UTC",
+    "generatedAt": "2026-12-27 01:44 UTC",
     "dataMode": "live"
   },
   "actionItems": [],
   "recentUpdates": [
     {
       "cadence": "일간",
-      "count": 3,
+      "count": 4,
       "items": [
         {
           "id": "update-btc",
           "category": "암호화폐",
           "title": "비트코인 (BTC/USD)",
-          "latestLabel": "2026-12-26",
-          "updatedLabel": "2026-12-26"
+          "latestLabel": "2026-12-27",
+          "updatedLabel": "2026-12-27"
         },
         {
           "id": "update-eth",
           "category": "암호화폐",
           "title": "이더리움 (ETH/USD)",
-          "latestLabel": "2026-12-26",
-          "updatedLabel": "2026-12-26"
+          "latestLabel": "2026-12-27",
+          "updatedLabel": "2026-12-27"
         },
         {
           "id": "update-usdkrw",
           "category": "환율",
           "title": "달러/원 환율",
-          "latestLabel": "2026-12-26",
-          "updatedLabel": "2026-12-26"
+          "latestLabel": "2026-12-27",
+          "updatedLabel": "2026-12-27"
+        },
+        {
+          "id": "update-wti",
+          "category": "원자재",
+          "title": "WTI 원유",
+          "latestLabel": "2026-12-24",
+          "updatedLabel": "2026-12-27"
         }
       ]
     }
@@ -46,7 +53,7 @@
           "title": "코스피 지수 1일 급등",
           "value": "5,246.43pt (+1.80%)",
           "asOf": "2026-12-24",
-          "updatedAsOf": "2026-12-26",
+          "updatedAsOf": "2026-12-27",
           "detail": "2026-12-24 기준"
         },
         {
@@ -56,7 +63,7 @@
           "title": "S&P 500 1일 급등",
           "value": "7,430.93pt (+3.26%)",
           "asOf": "2026-12-24",
-          "updatedAsOf": "2026-12-26",
+          "updatedAsOf": "2026-12-27",
           "detail": "2026-12-24 기준"
         },
         {
@@ -66,7 +73,7 @@
           "title": "나스닥 종합지수 1일 급등",
           "value": "25,187.15pt (+3.14%)",
           "asOf": "2026-12-24",
-          "updatedAsOf": "2026-12-26",
+          "updatedAsOf": "2026-12-27",
           "detail": "2026-12-24 기준"
         }
       ]
