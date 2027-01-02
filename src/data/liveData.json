@@ -2,63 +2,35 @@
   "dashboardMeta": {
     "title": "내 지표 대시보드",
     "subtitle": "매일 자동 수집되는 암호화폐·환율·주가지수·원자재 지표",
-    "generatedAt": "2027-01-01 02:58 UTC",
+    "generatedAt": "2027-01-02 02:47 UTC",
     "dataMode": "live"
   },
   "actionItems": [],
   "recentUpdates": [
     {
       "cadence": "일간",
-      "count": 7,
+      "count": 3,
       "items": [
         {
           "id": "update-btc",
           "category": "암호화폐",
           "title": "비트코인 (BTC/USD)",
-          "latestLabel": "2027-01-01",
-          "updatedLabel": "2027-01-01"
+          "latestLabel": "2027-01-02",
+          "updatedLabel": "2027-01-02"
         },
         {
           "id": "update-eth",
           "category": "암호화폐",
           "title": "이더리움 (ETH/USD)",
-          "latestLabel": "2027-01-01",
-          "updatedLabel": "2027-01-01"
+          "latestLabel": "2027-01-02",
+          "updatedLabel": "2027-01-02"
         },
         {
           "id": "update-usdkrw",
           "category": "환율",
           "title": "달러/원 환율",
-          "latestLabel": "2027-01-01",
-          "updatedLabel": "2027-01-01"
-        },
-        {
-          "id": "update-sp500",
-          "category": "주가지수",
-          "title": "S&P 500",
-          "latestLabel": "2026-12-31",
-          "updatedLabel": "2027-01-01"
-        },
-        {
-          "id": "update-nasdaq",
-          "category": "주가지수",
-          "title": "나스닥 종합지수",
-          "latestLabel": "2026-12-31",
-          "updatedLabel": "2027-01-01"
-        },
-        {
-          "id": "update-wti",
-          "category": "원자재",
-          "title": "WTI 원유",
-          "latestLabel": "2026-12-31",
-          "updatedLabel": "2027-01-01"
-        },
-        {
-          "id": "update-gold",
-          "category": "원자재",
-          "title": "금 (Gold)",
-          "latestLabel": "2026-12-31",
-          "updatedLabel": "2027-01-01"
+          "latestLabel": "2027-01-02",
+          "updatedLabel": "2027-01-02"
         }
       ]
     }
@@ -74,7 +46,7 @@
           "title": "S&P 500 1일 급락",
           "value": "7,265.61pt (-1.53%)",
           "asOf": "2026-12-31",
-          "updatedAsOf": "2027-01-01",
+          "updatedAsOf": "2027-01-02",
           "detail": "2026-12-31 기준"
         },
         {
@@ -84,7 +56,7 @@
           "title": "나스닥 종합지수 1일 급락",
           "value": "24,493.17pt (-2.14%)",
           "asOf": "2026-12-31",
-          "updatedAsOf": "2027-01-01",
+          "updatedAsOf": "2027-01-02",
           "detail": "2026-12-31 기준"
         }
       ]
